@@ -1,0 +1,58 @@
+Deploy
+Media Manager
+
+High contrast (white text)
+
+Navigate
+
+🚀 Create Content
+
+✅ Review & Publish Queue
+
+🎨 White-Labeling
+
+⚙️ Connections
+
+Not configured yet:
+
+Meta (Facebook/Instagram)
+YouTube
+TikTok
+OpenAI / LLM
+
+Log out
+
+/* Inputs and placeholders */ .stApp input, .stApp textarea, .stApp select, .stApp option, .stApp .stTextInput input, .stApp .stTextArea textarea { color: #FFFFFF !important; background: rgba(255,255,255,0.02) !important; border: 1px solid rgba(59,130,246,0.10) !important; padding: 10px !important; border-radius: 10px !important; } .stApp input::placeholder, .stApp textarea::placeholder { color: #FFFFFF !important; opacity: 0.95 !important; }
+
+/* Labels */ .stApp div[data-testid="stWidgetLabel"], .stApp label { color: #FFFFFF !important; font-weight:700 !important; }
+
+/* Buttons */ div.stButton > button { background: linear-gradient(90deg,#3B82F6,#2563EB) !important; color: #FFFFFF !important; border-radius: 10px !important; padding: 10px 16px !important; border: none !important; box-shadow: 0 10px 30px rgba(59,130,246,0.12) !important; font-weight:700 !important; } div.stButton > button:hover { transform: translateY(-2px) !important; }
+
+/* Make sure sidebars and captions are readable */ section[data-testid="stSidebar"] { background: rgba(255,255,255,0.02) !important; } section[data-testid="stSidebar"] * { color: #FFFFFF !important; }
+
+/* Ensure Streamlit headings and markdown are white */ .stApp h1, .stApp h2, .stApp h3, .stApp p, .stApp span { color: #FFFFFF !important; }
+
+/* mm-badge styles */ .mm-badge-approve { background: rgba(16,185,129,0.12); color: #10B981; padding:6px 8px; border-radius:8px; font-weight:700; } .mm-badge-reject { background: rgba(239,68,68,0.12); color: #EF4444; padding:6px 8px; border-radius:8px; font-weight:700; }
+
+/* Global background */ .stApp { background: #090D16 !important; }
+
+Media Manager
+
+AI Multi-Agent Social Media Automation
+
+Media Manager
+AI-powered social media content creation & scheduling
+Theme
+Launch demo
+New content idea
+
+Paste your raw idea, notes, or script
+
+Target platforms
+
+Facebook
+Instagram
+Tiktok
+Youtube
+
+✨ Generate with AI Agents
